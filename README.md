@@ -16,7 +16,7 @@ and fiat currencies using live Bitcoin prices.
 • ⏱️ Always returns UTC timestamps  
 
 
-📌 EXAMPLE (DIRECT COMMAND)
+📌 EXAMPLE (DIRECT TOOLHOUSE COMMAND)
 --------------------------
 
   1,000 sats ≈ $0.6914 USD
